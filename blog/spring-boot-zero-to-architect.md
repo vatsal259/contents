@@ -1,7 +1,7 @@
 ---
-title: "Spring Boot Ultra: Main Character Energy for Your Backend"
+title: "Spring Boot: Main Character Energy for Your Backend"
 date: 2026-08-08
-excerpt: The ultra Spring Boot textbook - Parts I–XXI with deep lessons, matrices, mermaid diagrams, labs, architect chapters (starters, Actuator, security, GraphQL, SSL, JdbcClient, CRaC), plus a 972-topic atlas with official docs links.
+excerpt: The Spring Boot textbook - Parts I–XXI with deep lessons, matrices, mermaid diagrams, labs, architect chapters (starters, Actuator, security, GraphQL, SSL, JdbcClient, CRaC), plus a 972-topic atlas with official docs links.
 ---
 
 > Spring Boot looks like magic until you see the machinery: an **ApplicationContext** that owns your object graph, **auto-configuration** that politely creates beans, and **proxies** that implement transactions and security around your code.
